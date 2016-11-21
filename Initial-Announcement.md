@@ -42,5 +42,5 @@ However, the entry barriers are just super high right now; with Provident One, t
 
 We want to see new insurance companies flourishing and tackling big problems.
 
-Luis Cuende & Jorge Izquierdo,
+[Luis Cuende](https://twitter.com/licuende) & [Jorge Izquierdo](https://twitter.com/izqui9),
 Provident One creators.
