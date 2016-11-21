@@ -7,10 +7,10 @@ One of the things that seemed like extremely down to earth, but that in practice
 However, when we started researching about how to **become an insurer**, we figured out it was a **too-complex, too-bureaucratic, too-expensive** process for a startup like ours.
 
 
-During my time at [Stampery](https://stampery.com), one of the easiest ways to timestamp data with the blockchain, I directly experienced how blockchain can make unnecessary processes from the past totally disappear. So we thought: let’s deploy a blockchain insurance fund and we should be fine!
+During [Luis](https://twitter.com/licuende)'s time at [Stampery](https://stampery.com), one of the easiest ways to timestamp data with the blockchain, I directly experienced how blockchain can make unnecessary processes from the past totally disappear. So we thought: let’s deploy a blockchain insurance fund and we should be fine!
 
 
-But… Surprise! There are not solutions for replacing traditional insurance models with blockchain-based architectures. There has been a lot of talk about this, yet there are no reusable components ready to achieve this.
+But… Surprise! There are no solutions for replacing traditional insurance models with blockchain-based architectures. There has been a lot of talk about this, yet there are no reusable components ready to achieve this.
 
 
 What we needed was not P2P insurance, an area in which there are multiple solutions already; what we needed was a way to set up a typical insurance fund, but in a way that **we are not the ultimate owner of the money in the fund**.
@@ -41,3 +41,6 @@ We believe insurance is such an important piece of the world; it helps us prepar
 However, the entry barriers are just super high right now; with Provident One, they are nonexistent.
 
 We want to see new insurance companies flourishing and tackling big problems.
+
+Luis Cuende & Jorge Izquierdo,
+Provident One creators.
