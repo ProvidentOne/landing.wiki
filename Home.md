@@ -1,2 +1,2 @@
 - [Introducing Provident One](https://github.com/ProvidentOne/landing/wiki/Introducing-Provident-One:-Unlocking-insurance-for everyone)
-- [Whitepaper](https://www.notion.so/ProvidentOne-decentralized-perfect-information-insurance-vehicle-on-an-Ethereum-blockchain-3e18bde536b347a9a061d670f48d453a)
+- [Whitepaper](https://provident.one/whitepaper)
